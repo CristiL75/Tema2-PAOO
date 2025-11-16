@@ -1,0 +1,30 @@
+# Build directories
+build/
+*.o
+*.obj
+*.exe
+*.out
+
+# IDE files
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+
+# Debug files
+*.pdb
+*.ilk
+
+# Temporary files
+*~
+*.swp
+*.tmp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
